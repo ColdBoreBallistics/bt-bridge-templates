@@ -1,3 +1,3 @@
 # BT Bridge Templates — tooling dependencies (lint + index builder)
 # Python 3.11 or later required.
-packaging>=26.2
+packaging>=26.3
